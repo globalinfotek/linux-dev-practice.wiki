@@ -4,4 +4,4 @@ Welcome to the linux-dev-practice wiki!
 
 How should I do a code review?
 
-[How can I update my CDE?](#CDE-Update)
+[How can I update my CDE?](https://github.com/globalinfotek/linux-dev-practice/wiki/CDE-Update)
