@@ -6,6 +6,8 @@ The Common Development Environment (CDE) will be periodically updated throughout
 
 ## How to update
 
+Choose one of the following options based on your need.
+
 ### Easy
 
 If your CDE is already running: `vagrant provision`
