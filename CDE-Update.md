@@ -18,7 +18,7 @@ If your CDE is halted: `vagrant up --provision`
 
 ### Long version
 
-**WARNING:** The `destroy` command will delete your CDE and you will lose any work not saved in the repo directory.
+**WARNING:** The `destroy` command will delete your CDE and you will lose any work or changes not saved in the repo directory.
 
 ```
 vagrant destroy
