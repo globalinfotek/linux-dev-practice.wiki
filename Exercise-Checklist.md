@@ -2,9 +2,17 @@
 
 ## DECISIONS
 
-* Which category: user mode, kernel, ELF, something new?
-* Is your exercise sufficiently small or could it be broken up?  (e.g., File I/O (read) and File I/O (write) exercises in lieu of a large File I/O exercise)
-* Can you easily automate stand-alone tests for your exercise?  (e.g., How would you approach testing multi-threaded processing if you have no control over the hardware executing the tests?  How could you reliably test client/server sockets without a test network?)
+* Which category does your exercise fall under?
+    * user mode programming
+    * kernel programming
+    * ELF-parsing
+    * something new?
+* Is your exercise sufficiently small or could it be broken up?
+    * File I/O (read) and File I/O (write) exercises in lieu of a large File I/O exercise
+* Can you easily automate stand-alone tests for your exercise?
+    * How would you approach testing multi-threaded processing if you have no control over the hardware executing the tests?
+    * How could you reliably test client/server sockets without a test network?
+    * Could you effectively validate your exercise without a code review?
 
 ## BOOKKEEPING
 
