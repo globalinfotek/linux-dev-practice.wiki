@@ -23,7 +23,7 @@ The root-level repo holds a `README.md`.  That file is the repository for all ex
 Following a standard layout and naming convention will help users as they proceed from one exercise to another.
 
 1. (on branch "dev") Pick an available challenge number within a category and update the README.md.
-1. Create your new exercise branch based on your ticket number (e.g., `git checkout LIDE-9`).
+1. Create your new exercise branch based on your ticket number (e.g., `git checkout -b LIDE-9`).
 1. Create your new challenge directory: `exercises/<category>/challenge_<NNN>`
 1. Within that challenge directory, create:
     * `NNN_source.c` (or some similar "Put your code here" source file)
