@@ -12,7 +12,16 @@ The root-level repo holds a `README.md`.  That file is the repository for all ex
 
 ## EXERCISE CHECKLIST
 
-[ ] (on branch "dev") Pick an available challenge number within a category and update the README.md.
-[ ] Create your new exercise branch based on your ticket number (e.g., `git checkout LIDE-9`).
-[ ] Create your new challenge directory: `exercises/<category>/challenge_<NNN>`
-[ ] 
+Following a standard layout and naming convention will help users as they proceed from one exercise to another.
+
+1. (on branch "dev") Pick an available challenge number within a category and update the README.md.
+1. Create your new exercise branch based on your ticket number (e.g., `git checkout LIDE-9`).
+1. Create your new challenge directory: `exercises/<category>/challenge_<NNN>`
+1. Within that challenge directory, create:
+    * `NNN_source.c` (or some similar "Put your code here" source file)
+    * `dist` directory (keep the challenge directory free of clutter: object code, binaries, etc)
+    * `Makefile` (or a similar build solution.  Try to make the user's build command the default so they just have to `make`)
+    * `README.md` (Tell them what they need to know about this challenge.  Recommended sections: Description, Details, Testing.)
+    * `solution` directory (should hold an example code solution and considerations.  E.g., `<NNN>_example.c` and `README_solution.md`)
+    * `test` directory (or a similar repository for test code.  Test functionality has already been added to the CDE for your use.)
+
