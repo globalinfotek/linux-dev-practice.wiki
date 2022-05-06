@@ -22,7 +22,7 @@ The root-level repo holds a `README.md`.  That file is the repository for all ex
 
 Following a standard layout and naming convention will help users as they proceed from one exercise to another.
 
-- [ ] (on branch "dev") Pick an available challenge number within a category and update the README.md.
+- [ ] (on branch "dev") Pick an available challenge number within a category, update the README.md, commit and push to `dev`.
 - [ ] Create your new exercise branch based on your ticket number (e.g., `git checkout -b LIDE-9`).
 - [ ] Create your new challenge directory: `exercises/<category>/challenge_<NNN>`
 - [ ] Within that challenge directory, create:
